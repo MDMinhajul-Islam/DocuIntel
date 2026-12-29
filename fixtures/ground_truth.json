@@ -1,0 +1,418 @@
+{
+  "01_northstar_invoice.pdf": {
+    "records": [
+      {
+        "invoice_number": "INV-1042",
+        "invoice_date": "2026-11-18",
+        "supplier_name": "Northstar Office Supply",
+        "customer_name": "Horizon Finance",
+        "subtotal": "500",
+        "tax": "50",
+        "total": "550",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Office chairs",
+            "quantity": "4",
+            "unit_price": "125",
+            "amount": "500"
+          }
+        ]
+      }
+    ],
+    "expected_status": "completed"
+  },
+  "02_cedar_multipage.pdf": {
+    "records": [
+      {
+        "invoice_number": "INV-1043",
+        "invoice_date": "2026-11-18",
+        "supplier_name": "Cedar Technology",
+        "customer_name": "Horizon Finance",
+        "subtotal": "720",
+        "tax": "72",
+        "total": "792",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Network switches",
+            "quantity": "3",
+            "unit_price": "240",
+            "amount": "720"
+          }
+        ]
+      }
+    ],
+    "expected_status": "completed"
+  },
+  "03_invoice_packet.pdf": {
+    "records": [
+      {
+        "invoice_number": "INV-1044",
+        "invoice_date": "2026-11-18",
+        "supplier_name": "Atlas Logistics",
+        "customer_name": "Horizon Finance",
+        "subtotal": "300",
+        "tax": "30",
+        "total": "330",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Delivery service",
+            "quantity": "5",
+            "unit_price": "60",
+            "amount": "300"
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-1045",
+        "invoice_date": "2026-11-18",
+        "supplier_name": "Harbor Consulting",
+        "customer_name": "Maple Holdings",
+        "subtotal": "900",
+        "tax": "90",
+        "total": "990",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Advisory services",
+            "quantity": "2",
+            "unit_price": "450",
+            "amount": "900"
+          }
+        ]
+      }
+    ],
+    "expected_status": "completed"
+  },
+  "04_scanned_invoice.png": {
+    "records": [
+      {
+        "invoice_number": "INV-1046",
+        "invoice_date": "2026-11-18",
+        "supplier_name": "Orion Systems",
+        "customer_name": "Maple Holdings",
+        "subtotal": "660",
+        "tax": "66",
+        "total": "726",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Laptop docking stations",
+            "quantity": "6",
+            "unit_price": "110",
+            "amount": "660"
+          }
+        ]
+      }
+    ],
+    "expected_status": "completed"
+  },
+  "05_low_quality_scan.jpg": {
+    "records": [
+      {
+        "invoice_number": "INV-1047",
+        "invoice_date": "2026-11-18",
+        "supplier_name": "Summit Paper",
+        "customer_name": "Horizon Finance",
+        "subtotal": "320",
+        "tax": "32",
+        "total": "352",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Paper boxes",
+            "quantity": "8",
+            "unit_price": "40",
+            "amount": "320"
+          }
+        ]
+      }
+    ],
+    "expected_status": "completed"
+  },
+  "06_multiframe.tiff": {
+    "records": [
+      {
+        "invoice_number": "INV-1048",
+        "invoice_date": "2026-11-18",
+        "supplier_name": "Bluebird Digital",
+        "customer_name": "Maple Holdings",
+        "subtotal": "500",
+        "tax": "50",
+        "total": "550",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Software licenses",
+            "quantity": "2",
+            "unit_price": "250",
+            "amount": "500"
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-1049",
+        "invoice_date": "2026-11-18",
+        "supplier_name": "Crescent Services",
+        "customer_name": "Horizon Finance",
+        "subtotal": "245",
+        "tax": "25",
+        "total": "270",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Cleaning supplies",
+            "quantity": "7",
+            "unit_price": "35",
+            "amount": "245"
+          }
+        ]
+      }
+    ],
+    "expected_status": "completed"
+  },
+  "07_scanned_pdf.pdf": {
+    "records": [
+      {
+        "invoice_number": "INV-1050",
+        "invoice_date": "2026-11-18",
+        "supplier_name": "Meridian Supplies",
+        "customer_name": "Maple Holdings",
+        "subtotal": "360",
+        "tax": "36",
+        "total": "396",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Display units",
+            "quantity": "3",
+            "unit_price": "120",
+            "amount": "360"
+          }
+        ]
+      }
+    ],
+    "expected_status": "completed"
+  },
+  "08_ledger.xlsx": {
+    "records": [
+      {
+        "invoice_number": "INV-1042",
+        "invoice_date": "2026-11-18",
+        "supplier_name": "Northstar Office Supply",
+        "customer_name": "Horizon Finance",
+        "subtotal": "500",
+        "tax": "50",
+        "total": "575",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Office chairs",
+            "quantity": "4",
+            "unit_price": "125",
+            "amount": "500"
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-1043",
+        "invoice_date": "2026-11-18",
+        "supplier_name": "Cedar Technology",
+        "customer_name": "Horizon Finance",
+        "subtotal": "720",
+        "tax": "72",
+        "total": "792",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Network switches",
+            "quantity": "3",
+            "unit_price": "240",
+            "amount": "720"
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-1044",
+        "invoice_date": "2026-11-18",
+        "supplier_name": "Atlas Logistics",
+        "customer_name": "Horizon Finance",
+        "subtotal": "300",
+        "tax": "30",
+        "total": "330",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Delivery service",
+            "quantity": "5",
+            "unit_price": "60",
+            "amount": "300"
+          }
+        ]
+      }
+    ],
+    "expected_status": "completed"
+  },
+  "09_import.csv": {
+    "records": [
+      {
+        "invoice_number": "INV-1045",
+        "invoice_date": "2026-11-18",
+        "supplier_name": "Harbor Consulting",
+        "customer_name": "Maple Holdings",
+        "subtotal": "900",
+        "tax": "90",
+        "total": "990",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Advisory services",
+            "quantity": "2",
+            "unit_price": "450",
+            "amount": "900"
+          }
+        ]
+      }
+    ],
+    "expected_status": "completed"
+  },
+  "10_legacy.xls": {
+    "records": [
+      {
+        "invoice_number": "INV-1046",
+        "invoice_date": "2026-11-18",
+        "supplier_name": "Orion Systems",
+        "customer_name": "Maple Holdings",
+        "subtotal": "660",
+        "tax": "66",
+        "total": "726",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Laptop docking stations",
+            "quantity": "6",
+            "unit_price": "110",
+            "amount": "660"
+          }
+        ]
+      }
+    ],
+    "expected_status": "completed"
+  },
+  "11_missing_customer.pdf": {
+    "records": [
+      {
+        "invoice_number": "INV-1049",
+        "invoice_date": "2026-11-18",
+        "supplier_name": "Crescent Services",
+        "customer_name": null,
+        "subtotal": "245",
+        "tax": "25",
+        "total": "270",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Cleaning supplies",
+            "quantity": "7",
+            "unit_price": "35",
+            "amount": "245"
+          }
+        ]
+      }
+    ],
+    "expected_status": "completed"
+  },
+  "12_duplicate_copy.pdf": {
+    "records": [
+      {
+        "invoice_number": "INV-1042",
+        "invoice_date": "2026-11-18",
+        "supplier_name": "Northstar Office Supply",
+        "customer_name": "Horizon Finance",
+        "subtotal": "500",
+        "tax": "50",
+        "total": "550",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Office chairs",
+            "quantity": "4",
+            "unit_price": "125",
+            "amount": "500"
+          }
+        ]
+      }
+    ],
+    "expected_status": "completed"
+  },
+  "14_receipt.pdf": {
+    "records": [
+      {
+        "invoice_number": "RCPT-209",
+        "invoice_date": "2026-11-18",
+        "supplier_name": "Clover Stationery",
+        "customer_name": null,
+        "subtotal": "24",
+        "tax": "2",
+        "total": "26",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Pen packs",
+            "quantity": "2",
+            "unit_price": "12",
+            "amount": "24"
+          }
+        ]
+      }
+    ],
+    "expected_status": "completed"
+  },
+  "15_hybrid_packet.pdf": {
+    "records": [
+      {
+        "invoice_number": "INV-1044",
+        "invoice_date": "2026-11-18",
+        "supplier_name": "Atlas Logistics",
+        "customer_name": "Horizon Finance",
+        "subtotal": "300",
+        "tax": "30",
+        "total": "330",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Delivery service",
+            "quantity": "5",
+            "unit_price": "60",
+            "amount": "300"
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-1045",
+        "invoice_date": "2026-11-18",
+        "supplier_name": "Harbor Consulting",
+        "customer_name": "Maple Holdings",
+        "subtotal": "900",
+        "tax": "90",
+        "total": "990",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Advisory services",
+            "quantity": "2",
+            "unit_price": "450",
+            "amount": "900"
+          }
+        ]
+      }
+    ],
+    "expected_status": "completed"
+  },
+  "13_corrupt.pdf": {
+    "records": [],
+    "expected_status": "failed"
+  }
+}

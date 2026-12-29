@@ -1,0 +1,19 @@
+digraph architecture {
+ graph [rankdir=LR, bgcolor="#f8fafc", pad=".25", nodesep=".5", ranksep=".65", fontname="DejaVu Sans", label="DocuIntel • processing and review architecture", labelloc=t, fontsize=21, fontcolor="#1e293b"];
+ node [shape=box, style="rounded,filled", color="#b6c4dd", fillcolor="#ffffff", fontname="DejaVu Sans", fontsize=11, margin=".20,.13", fontcolor="#23334f"];
+ edge [color="#72829d", fontname="DejaVu Sans", fontsize=9, fontcolor="#475569", arrowsize=.75];
+ ui [label="React workspace\nUpload · Dashboard · Review · Search",fillcolor="#e9edff",color="#6879de"];
+ api [label="FastAPI\nToken auth · validation · REST", fillcolor="#e9edff",color="#6879de"];
+ files [label="Original file volume\nUUID + SHA-256",shape=cylinder];
+ db [label="SQLite WAL\nJobs • Chunks • Invoices • Audit • FTS5",shape=cylinder,fillcolor="#e7f6ee",color="#319673"];
+ worker [label="Leased worker process\nHeartbeat · retries · checkpoints",fillcolor="#fff3d8",color="#c58b2b"];
+ route [label="Source routing",shape=diamond,fillcolor="#fff3d8",color="#c58b2b"];
+ pdf [label="Digital PDF\nPyMuPDF"];ocr [label="Scan / Image\nTesseract + Pillow"];sheet [label="Spreadsheet\nopenpyxl / xlrd / CSV"];
+ chunks [label="Page / row checkpoint\n+ bounded grouping"];
+ extract [label="Local evidence extraction\nOptional LLM JSON suggestions",fillcolor="#eeeafe",color="#8776d2"];
+ llm [label="Approved LLM provider\nOptional, excerpt only",style="rounded,dashed,filled",fillcolor="#f7f3ff"];
+ valid [label="Evidence gate\nDecimal checks · duplicate key",fillcolor="#fff3d8",color="#c58b2b"];
+ review [label="Correction + reconciliation\nVersion check · audit"];
+ search [label="Keyword FTS5 / semantic LSI"];
+ ui->api;api->files [label="stream"];api->db [label="enqueue"];db->worker [label="claim"];files->worker;worker->route;route->pdf;route->ocr;route->sheet;pdf->chunks;ocr->chunks;sheet->chunks;chunks->db [label="checkpoint"];chunks->extract;extract->llm [style=dashed];llm->valid [style=dashed];extract->valid;valid->db [label="persist"];db->search;search->api;api->review;review->db;
+}

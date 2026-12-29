@@ -1,0 +1,13 @@
+digraph schema {
+ graph [rankdir=LR,bgcolor="#f8fafc",pad=".25",nodesep=".5",ranksep=".8",label="DocuIntel • database schema",labelloc=t,fontname="DejaVu Sans",fontsize=21,fontcolor="#1e293b"];
+ node [shape=record,style="rounded,filled",fontname="DejaVu Sans",fontsize=11,color="#a9b7d0",fillcolor="#ffffff",fontcolor="#23334f"];
+ edge [fontname="DejaVu Sans",fontsize=10,color="#7385a8",arrowsize=.8];
+ docs [label="{DOCUMENTS|PK id\lname, ext, digest, size\lstatus, progress, units\lcreated, updated\l}",fillcolor="#e9edff"];
+ jobs [label="{JOBS|PK id\lFK document_id\lstatus, attempt, owner\llease_until, started, finished\lerror\l}"];
+ chunks [label="{CHUNKS|PK id\lFK document_id\lunit, location, method\ltext, meta JSON\l}"];
+ fts [label="{CHUNKS_FTS|rowid → chunks.id\ltext index\l}",fillcolor="#e7f6ee"];
+ inv [label="{INVOICES|PK id\lFK document_id\lordinal, identity_key\lfields JSON, evidence JSON\lissues JSON, locations JSON\lmethod, revision\l}"];
+ audit [label="{AUDIT|PK id\lFK document_id\linvoice_id (optional)\laction, detail JSON, created\l}"];
+ rec [label="{RECONCILIATIONS|PK id\lFK left_id, right_id\lresult JSON, created\l}"];
+ docs->jobs [label="1 : N"];docs->chunks [label="1 : N"];chunks->fts [label="FTS triggers"];docs->inv [label="1 : N"];docs->audit [label="1 : N"];inv->audit [label="optional logical link",style=dashed];docs->rec [label="left / right"];
+}

@@ -1,0 +1,2 @@
+Invoice number,Invoice date,Supplier,Customer,Currency,Subtotal,Tax,Total,Description,Quantity,Unit price,Line amount
+INV-1045,2026-11-18,Harbor Consulting,Maple Holdings,USD,900,90,990,Advisory services,2,450,900

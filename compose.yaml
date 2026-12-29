@@ -1,0 +1,35 @@
+services:
+  api:
+    build: .
+    image: docuintel:local
+    environment: &common
+      DOCUINTEL_DATA: /data
+      DOCUINTEL_TOKEN: ${DOCUINTEL_TOKEN:?Set DOCUINTEL_TOKEN in .env}
+      LLM_URL: ${LLM_URL:-}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-}
+      OCR_LANG: ${OCR_LANG:-eng}
+      MAX_FILE_MB: ${MAX_FILE_MB:-250}
+    volumes:
+      - storage:/data
+    ports:
+      - "127.0.0.1:8000:8000"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health',timeout=2)"]
+      interval: 20s
+      timeout: 5s
+      retries: 3
+  worker:
+    image: docuintel:local
+    build: .
+    command: ["python","-m","app.worker"]
+    environment: *common
+    volumes:
+      - storage:/data
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy
+volumes:
+  storage:

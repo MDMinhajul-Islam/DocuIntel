@@ -1,0 +1,3 @@
+WALKTHROUGH_VIDEO DocuIntel_Walkthrough.mp4 (converted from actual Chromium WebM recording)
+MOBILE_WIDTH {"layout":390,"scroll":390,"visual":390}
+BROWSER PASS: login, batch upload, processing, preview evidence, correction, validation, audit, reconciliation, keyword/semantic search, failed retry, mobile layout

@@ -1,0 +1,41 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+01_northstar_invoice.pdf completed 0.043 fields 8/8 items 4/4
+02_cedar_multipage.pdf completed 0.035 fields 8/8 items 4/4
+03_invoice_packet.pdf completed 0.035 fields 16/16 items 8/8
+04_scanned_invoice.png completed 0.952 fields 8/8 items 4/4
+05_low_quality_scan.jpg completed 0.369 fields 8/8 items 4/4
+06_multiframe.tiff completed 1.252 fields 16/16 items 8/8
+07_scanned_pdf.pdf completed 0.682 fields 8/8 items 4/4
+08_ledger.xlsx completed 0.018 fields 24/24 items 12/12
+09_import.csv completed 0.009 fields 8/8 items 4/4
+10_legacy.xls completed 0.01 fields 8/8 items 4/4
+11_missing_customer.pdf completed 0.012 fields 8/8 items 4/4
+12_duplicate_copy.pdf completed 0.012 fields 8/8 items 4/4
+14_receipt.pdf completed 0.016 fields 8/8 items 4/4
+15_hybrid_packet.pdf completed 1.371 fields 16/16 items 8/8
+Job e25f8491977f4f188532afbc12a52f7b failed (FileDataError)
+13_corrupt.pdf failed 0.008 fields 0/0 items 0/0
+STRESS {'pages': 1000, 'status': 'completed', 'actual_units': 1000, 'actual_records': 1000, 'invoice_id_correct': 1000, 'elapsed_seconds': 4.2119, 'upload_seconds': 0.0482, 'pages_per_second': 237.42, 'peak_process_rss_mib': 252.64, 'scope': 'One worker, generated digital-only 1000-page PDF; no OCR or LLM; RSS is process high-water including generator/tests/search.'}
+{
+  "documents": 15,
+  "completed": 14,
+  "failed": 1,
+  "document_success_rate": 0.9333333333333333,
+  "document_failure_rate": 0.06666666666666667,
+  "expected_outcomes": 15,
+  "scalar_exact_accuracy": 1.0,
+  "scalar_correct": 152,
+  "scalar_count": 152,
+  "line_item_exact_accuracy": 1.0,
+  "line_item_correct": 76,
+  "line_item_count": 76,
+  "explicit_null_correct": 2,
+  "explicit_null_count": 2,
+  "expected_records": 19,
+  "actual_records": 19,
+  "matched_invoice_ids": 19,
+  "mean_success_seconds": 0.34394285714285716,
+  "median_success_seconds": 0.0349,
+  "total_seconds": 4.8235
+}
